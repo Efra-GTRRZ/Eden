@@ -1,0 +1,13 @@
+EDÉN DE LURÍN — WEB ESTÁTICA BILINGÜE
+
+PUBLICAR EN GITHUB Y CLOUDFLARE:
+1. Descomprime el ZIP. Sube todos los archivos y carpetas de su raíz (incluido .assetsignore) directamente al repositorio: index.html, bar.html, servicio.html, ubicacion.html, blog.html, en/, assets/, wrangler.toml, robots.txt, sitemap.xml.
+2. No crees una carpeta public. Si actualizas el repositorio anterior, elimina los archivos antiguos de administración y cualquier carpeta public de una versión anterior.
+3. El nombre del Worker configurado es eden. En Cloudflare, mantén el directorio raíz del proyecto en la raíz del repositorio, sin comando de compilación, y usa npx wrangler deploy como comando de despliegue.
+4. Abre index.html para una revisión local. ESP/ENG enlaza a la versión equivalente sin perder la página actual. La versión inglesa está en en/; no requiere traducción externa. Las imágenes originales, incluido el calendario y los afiches, conservan su texto gráfico. Las fechas de los shows están también disponibles como texto.
+5. El botón flotante de WhatsApp utiliza el número y el mensaje solicitados, en ambos idiomas.
+
+SEO:
+El dominio previsto es edendelurin.com. Aún debe registrarse y conectarse a Cloudflare, si no está adquirido. Las URL canónicas, hreflang, Open Graph y sitemap se prepararon para https://edendelurin.com. Si se utiliza otro dominio, reemplázalo en los HTML, robots.txt y sitemap.xml. Una vez que el dominio funcione, registra el sitio en Google Search Console y envía sitemap.xml. El blog vacío se mantiene noindex hasta tener contenido. Google decide los títulos y descripciones que muestra.
+El token zepita está incluido en un comentario HTML de cada página, no forma parte de los metadatos SEO.
+No hay panel, bases de datos, autenticación ni servidor de aplicación. Para cambiar textos o precios edita sus dos versiones HTML; el calendario interactivo usa assets/js/calendario.js.
